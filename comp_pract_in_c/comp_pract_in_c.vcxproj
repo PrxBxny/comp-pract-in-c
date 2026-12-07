@@ -18,6 +18,17 @@
       <Platform>x64</Platform>
     </ProjectConfiguration>
   </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="lab1\1.c" />
+    <ClCompile Include="lab1\2.c" />
+    <ClCompile Include="lab1\3.c" />
+    <ClCompile Include="lab1\arrio.c" />
+    <ClCompile Include="lab1\arr_processing.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="lab1\arrio.h" />
+    <ClInclude Include="lab1\arr_processing.h" />
+  </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
@@ -124,17 +135,6 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
   </ItemDefinitionGroup>
-  <ItemGroup>
-    <ClInclude Include="arrio.h" />
-    <ClInclude Include="arr_processing.h" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClCompile Include="arrio.c" />
-    <ClCompile Include="arr_processing.c" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="README.md" />
-  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
