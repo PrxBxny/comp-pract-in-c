@@ -28,11 +28,18 @@
     <ClCompile Include="lab2\2.c" />
     <ClCompile Include="lab2\3.c" />
     <ClCompile Include="lab2\stringio.c" />
+    <ClCompile Include="lab3\libarray.c" />
+    <ClCompile Include="lab3\libmatrix.c" />
+    <ClCompile Include="lab3\loader.c" />
+    <ClCompile Include="lab3\main.c" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="lab1\arrio.h" />
     <ClInclude Include="lab1\arr_processing.h" />
     <ClInclude Include="lab2\stringio.h" />
+    <ClInclude Include="lab3\libarray.h" />
+    <ClInclude Include="lab3\libmatrix.h" />
+    <ClInclude Include="lab3\loader.h" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
